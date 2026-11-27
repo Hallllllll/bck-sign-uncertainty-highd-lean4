@@ -1,0 +1,21 @@
+RETRACTED BERNSTEIN OUTPUTS
+
+The first implementation of ray compactification in
+src/bernstein_certify_highd.py omitted the degree-dependent homogenization.
+Consequently, any "passed" tail certificate produced by that version for
+degree 256 or 512 is not a valid full-ray certificate.
+
+Affected preserved exploratory files:
+- d256/d256-bernstein-exact.json
+- d256/d256-lifted-exact2.json
+- d512/d512-bernstein-exact.json
+- d512/d512-tail-exact.json
+
+Their root-isolation data is separate from the faulty tail transform.  The
+d256 corrected tail file d256/d256-tail-corrected.json is authoritative for
+full-ray positivity.  Degree 512 is rejected by the exact rational sample in
+d512/d512-negative-t22p6.json.
+
+The corrected transform and two-way exact sample regression are in
+src/bernstein_certify_highd.py.  The regression log is
+raw/bernstein-regression.log and rejects q(1)=-1/10.

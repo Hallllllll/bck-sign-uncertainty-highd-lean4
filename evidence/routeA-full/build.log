@@ -1,0 +1,85 @@
+⚠ [7299/7352] Built HighD.Positivity (1.2s)
+warning: HighD/Positivity.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Positivity.lean: imports `Mathlib.Algebra.Polynomial.Eval.Coeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Positivity.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Positivity.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7300/7352] Ran HighD.Positivity:irArts
+warning: HighD/Positivity.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Positivity.lean: imports `Mathlib.Algebra.Polynomial.Eval.Coeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Positivity.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Positivity.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7301/7352] Built HighD.Data (1.5s)
+warning: HighD/Data.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7302/7352] Built HighD.Spec (2.0s)
+warning: HighD/Spec.lean: imports `Mathlib.Analysis.Fourier.FourierTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Spec.lean: imports `Mathlib.Analysis.InnerProductSpace.PiL2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Spec.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Spec.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7303/7352] Built HighD.RouteDataD2 (1.4s)
+warning: HighD/RouteDataD2.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7304/7352] Built HighD.SOSDataD2 (1.5s)
+warning: HighD/SOSDataD2.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7305/7352] Ran HighD.Spec:irArts
+warning: HighD/Spec.lean: imports `Mathlib.Analysis.Fourier.FourierTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Spec.lean: imports `Mathlib.Analysis.InnerProductSpace.PiL2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Spec.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Spec.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7307/7352] Ran HighD.Data:irArts
+warning: HighD/Data.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7308/7352] Built HighD.RoutePi (3.4s)
+warning: HighD/RoutePi.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/RoutePi.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7309/7352] Ran HighD.RoutePi:irArts
+warning: HighD/RoutePi.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/RoutePi.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7310/7352] Ran HighD.RouteDataD2:irArts
+warning: HighD/RouteDataD2.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7311/7352] Ran HighD.SOSDataD2:irArts
+warning: HighD/SOSDataD2.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7312/7352] Built HighD.RouteDataD3 (1.4s)
+warning: HighD/RouteDataD3.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7313/7352] Ran HighD.RouteDataD3:irArts
+warning: HighD/RouteDataD3.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7314/7352] Built HighD.SOSDataD3 (1.4s)
+warning: HighD/SOSDataD3.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7315/7352] Ran HighD.SOSDataD3:irArts
+warning: HighD/SOSDataD3.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7316/7352] Built HighD.RouteDataD4 (1.7s)
+warning: HighD/RouteDataD4.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7317/7352] Ran HighD.RouteDataD4:irArts
+warning: HighD/RouteDataD4.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7318/7352] Built HighD.SOSDataD4 (1.6s)
+warning: HighD/SOSDataD4.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7319/7352] Ran HighD.SOSDataD4:irArts
+warning: HighD/SOSDataD4.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7320/7352] Built HighD.FourierBasic (2.2s)
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.Calculus.Deriv.Polynomial` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7321/7352] Ran HighD.FourierBasic:irArts
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.Calculus.Deriv.Polynomial` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7322/7352] Built HighD.Coefficients (2.2s)
+✔ [7324/7352] Built HighD.FourierRecurrence (2.3s)
+✔ [7326/7352] Built HighD.FourierFamily (3.6s)
+ℹ [7328/7352] Built HighD.Fourier (3.2s)
+info: HighD/Fourier.lean:123:0: 'HighD.integrable_radialGaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HighD/Fourier.lean:124:0: 'HighD.fourier_laguerre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HighD/Fourier.lean:125:0: 'HighD.fourier_evenLaguerre_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7330/7352] Built HighD.WitnessPositivity (9.4s)
+✔ [7332/7352] Built HighD.Bound (1.9s)
+✔ [7334/7352] Built HighD.RouteBound (1.8s)
+✔ [7336/7352] Built HighD.RouteCertificate (2.3s)
+✔ [7338/7352] Built HighD.RouteCertificateRay (2.1s)
+✔ [7340/7352] Built HighD.PositiveSquares (1.9s)
+✔ [7342/7352] Built HighD.WinnerD3 (22s)
+✔ [7344/7352] Built HighD.WinnerD2 (73s)
+✔ [7346/7352] Built HighD.WinnerD4 (120s)
+✔ [7348/7352] Built HighD.Main (2.1s)
+✔ [7350/7352] Built HighD (1.7s)
+Build completed successfully (7352 jobs).

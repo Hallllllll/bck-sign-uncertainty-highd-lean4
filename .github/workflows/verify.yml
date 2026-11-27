@@ -1,0 +1,57 @@
+name: Exact certificates and Lean replay
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 45
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      LEAN_NUM_THREADS: '4'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Install replay tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y time tmux util-linux python3-venv
+          archive="$RUNNER_TEMP/elan.tar.gz"
+          curl --fail --silent --show-error --location \
+            https://github.com/leanprover/elan/releases/download/v4.4.0/elan-x86_64-unknown-linux-gnu.tar.gz \
+            --output "$archive"
+          printf '%s  %s\n' 0e8250aa2be86c7af929ade68db617af9edc8b9ccf6eaf5ece228250d0d032e2 "$archive" | sha256sum -c -
+          tar -xzf "$archive" -C "$RUNNER_TEMP" elan-init
+          "$RUNNER_TEMP/elan-init" -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Python exact checks
+        run: |
+          python3 -m venv "$RUNNER_TEMP/route-a-venv"
+          "$RUNNER_TEMP/route-a-venv/bin/pip" install -r verification/requirements.txt
+          bash verification/check-python.sh "$RUNNER_TEMP/exact-replay" "$RUNNER_TEMP/route-a-venv/bin/python"
+      - name: Fetch mathlib cache for the Lean import closure
+        working-directory: lean_proof
+        run: |
+          mapfile -t imports < <(
+            sed -nE 's/^(public |private )?import (Mathlib(\.[A-Za-z0-9_]+)*).*$/\2/p' \
+              HighD.lean HighD/*.lean ../verification/Axioms.lean | sort -u
+          )
+          test "${#imports[@]}" -gt 0
+          lake exe cache get "${imports[@]}"
+      - name: Build and replay all project modules
+        run: |
+          bash verification/check.sh "$RUNNER_TEMP/lean-replay"
+          python3 verification/metrics.py "$RUNNER_TEMP/lean-replay" > "$RUNNER_TEMP/lean-replay/metrics.tsv"
+      - name: Save replay evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: ubuntu-26.04-replay
+          path: |
+            ${{ runner.temp }}/exact-replay/
+            ${{ runner.temp }}/lean-replay/
+          if-no-files-found: ignore

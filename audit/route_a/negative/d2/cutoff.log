@@ -1,0 +1,78 @@
+⚠ [7111/7155] Replayed HighD.Spec
+warning: HighD/Spec.lean: imports `Mathlib.Analysis.Fourier.FourierTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Spec.lean: imports `Mathlib.Analysis.InnerProductSpace.PiL2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Spec.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Spec.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7112/7155] Ran HighD.Spec:irArts
+warning: HighD/Spec.lean: imports `Mathlib.Analysis.Fourier.FourierTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Spec.lean: imports `Mathlib.Analysis.InnerProductSpace.PiL2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Spec.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Spec.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7299/7352] Replayed HighD.Positivity
+warning: HighD/Positivity.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Positivity.lean: imports `Mathlib.Algebra.Polynomial.Eval.Coeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Positivity.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Positivity.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7300/7352] Replayed HighD.Data
+warning: HighD/Data.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7301/7352] Replayed HighD.RoutePi
+warning: HighD/RoutePi.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/RoutePi.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7305/7352] Replayed HighD.FourierBasic
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.Calculus.Deriv.Polynomial` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7306/7352] Ran HighD.FourierBasic:irArts
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.Calculus.Deriv.Polynomial` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/FourierBasic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [7311/7352] Replayed HighD.Fourier
+info: HighD/Fourier.lean:123:0: 'HighD.integrable_radialGaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HighD/Fourier.lean:124:0: 'HighD.fourier_laguerre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HighD/Fourier.lean:125:0: 'HighD.fourier_evenLaguerre_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7315/7352] Ran HighD.Positivity:irArts
+warning: HighD/Positivity.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Positivity.lean: imports `Mathlib.Algebra.Polynomial.Eval.Coeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Positivity.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/Positivity.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7318/7352] Ran HighD.Data:irArts
+warning: HighD/Data.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7319/7352] Ran HighD.RoutePi:irArts
+warning: HighD/RoutePi.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HighD/RoutePi.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7328/7352] Built HighD.RouteDataD2 (1.4s)
+warning: HighD/RouteDataD2.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7329/7352] Ran HighD.RouteDataD2:irArts
+warning: HighD/RouteDataD2.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7330/7352] Replayed HighD.SOSDataD2
+warning: HighD/SOSDataD2.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7331/7352] Ran HighD.SOSDataD2:irArts
+warning: HighD/SOSDataD2.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7332/7352] Replayed HighD.RouteDataD3
+warning: HighD/RouteDataD3.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7333/7352] Ran HighD.RouteDataD3:irArts
+warning: HighD/RouteDataD3.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7334/7352] Replayed HighD.SOSDataD3
+warning: HighD/SOSDataD3.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7335/7352] Ran HighD.SOSDataD3:irArts
+warning: HighD/SOSDataD3.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7337/7352] Replayed HighD.RouteDataD4
+warning: HighD/RouteDataD4.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7338/7352] Ran HighD.RouteDataD4:irArts
+warning: HighD/RouteDataD4.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7339/7352] Replayed HighD.SOSDataD4
+warning: HighD/SOSDataD4.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7340/7352] Ran HighD.SOSDataD4:irArts
+warning: HighD/SOSDataD4.lean: imports `Mathlib.Algebra.Algebra.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [7344/7352] Building HighD.WinnerD2 (43s)
+trace: .> LEAN_PATH=PROJECT/lean_proof/.lake/packages/Cli/.lake/build/lib/lean:PROJECT/lean_proof/.lake/packages/batteries/.lake/build/lib/lean:PROJECT/lean_proof/.lake/packages/Qq/.lake/build/lib/lean:PROJECT/lean_proof/.lake/packages/aesop/.lake/build/lib/lean:PROJECT/lean_proof/.lake/packages/proofwidgets/.lake/build/lib/lean:PROJECT/lean_proof/.lake/packages/importGraph/.lake/build/lib/lean:PROJECT/lean_proof/.lake/packages/LeanSearchClient/.lake/build/lib/lean:PROJECT/lean_proof/.lake/packages/plausible/.lake/build/lib/lean:PROJECT/lean_proof/.lake/packages/mathlib/.lake/build/lib/lean:RUN/routeA/coordinator/negative/d2/project/.lake/build/lib/lean ELAN/toolchains/leanprover--lean4---v4.36.0/bin/lean RUN/routeA/coordinator/negative/d2/project/HighD/WinnerD2.lean -o RUN/routeA/coordinator/negative/d2/project/.lake/build/lib/lean/HighD/WinnerD2.olean -i RUN/routeA/coordinator/negative/d2/project/.lake/build/lib/lean/HighD/WinnerD2.ilean -c RUN/routeA/coordinator/negative/d2/project/.lake/build/ir/HighD/WinnerD2.c --setup RUN/routeA/coordinator/negative/d2/project/.lake/build/ir/HighD/WinnerD2.setup.json --json
+error: HighD/WinnerD2.lean:17:77: Tactic `decide` proved that the proposition
+  axpy left powers [] = sos sh sk sr A D H K R
+is false
+Some required targets logged failures:
+- HighD.WinnerD2
+error: build failed

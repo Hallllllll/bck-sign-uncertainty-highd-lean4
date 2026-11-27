@@ -1,0 +1,10 @@
+dimension	operation	wall_s	user_s	system_s	peak_RSS_KiB	exit
+2	weight	38.87	36.74	2.11	4038820	1
+2	cutoff	46.86	44.61	2.19	4191416	1
+2	restored	76.95	74.69	2.20	4213784	0
+3	weight	22.94	20.85	2.04	3979604	1
+3	cutoff	9.15	7.09	2.00	4099368	1
+3	restored	26.47	24.20	2.21	4098272	0
+4	weight	64.87	62.67	2.10	4081232	1
+4	cutoff	81.34	79.11	2.18	4290492	1
+4	restored	118.69	116.39	2.21	4307128	0

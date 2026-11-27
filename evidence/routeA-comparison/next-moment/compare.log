@@ -1,0 +1,8 @@
+d=3 degree=110 modes=56 smallest certified node=4953047123032886977768372940770127777/1000000000000000000000000000000000000
+  all quadrature weights strictly positive; smallest weight enclosure [1.067349026458241029653e-103 +/- 1.99e-125]
+  minimum forced zero multiplicity 111 exceeds degree 110
+  extra even mode 112: value at zero minus quadrature = [-201.761921304848907352760 +/- 4.01e-22]
+d=4 degree=142 modes=72 smallest certified node=5862620016201579740775469337287272149/1000000000000000000000000000000000000
+  all quadrature weights strictly positive; smallest weight enclosure [1.478459074792100899423e-123 +/- 2.50e-145]
+  minimum forced zero multiplicity 143 exceeds degree 142
+  extra even mode 144: value at zero minus quadrature = [-892.402594418349959129276 +/- 3.72e-22]

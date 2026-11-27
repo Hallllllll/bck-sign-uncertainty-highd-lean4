@@ -1,0 +1,5 @@
+rejected d=3 exp=8 reason=negative off-contact sample at 32.982183433980204
+rejected d=3 exp=12 reason=negative off-contact sample at 100.31395257357902
+rejected d=3 exp=16 reason=negative off-contact sample at 152.03972940169996
+rejected d=3 exp=20 reason=negative off-contact sample at 626.0768594357322
+VERIFIED d=3 degree=112 exp=24 lower=49530471230328869777683719407601277/10000000000000000000000000000000000 cutoff=24765235615164434888841859703800639/5000000000000000000000000000000000 cuts=109 output=d3-p24.log

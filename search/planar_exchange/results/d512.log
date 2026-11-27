@@ -1,0 +1,11 @@
+d=512 last-crossing candidate 4488104340381374463457393824720879/1250000000000000000000000000000000 < t < 35904834723050995707659150597767033/10000000000000000000000000000000000
+Traceback (most recent call last):
+  File "RUN/routeA/coordinator/planar_exchange/lift.py", line 50, in <module>
+    main()
+  File "RUN/routeA/coordinator/planar_exchange/lift.py", line 44, in main
+    cuts=cover(p,b,roots)
+         ^^^^^^^^^^^^^^^^
+  File "RUN/routeA/coordinator/hermite/compact.py", line 65, in cover
+    if p(rat(a))<0 or p(rat(b))<0:raise ValueError(f'negative endpoint in [{float(a)}, {float(b)}]')
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: negative endpoint in [22.47094873511825, 22.724941498031626]

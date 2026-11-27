@@ -1,0 +1,8 @@
+degree=512 documented raw precision fixed at 340 decimal places
+exact sign at 89883794940473/4000000000000 = 1 value rounded 28.0722838978019
+exact sign at 11362470749015813/500000000000000 = -1 value rounded -19.4398983434409
+Supplied contacts alone did not reject this polynomial.
+degree=256 documented raw precision fixed at 180 decimal places
+exact sign at 89883794940473/4000000000000 = 1 value rounded 105.65859778553211
+exact sign at 11362470749015813/500000000000000 = 1 value rounded 29.46361259244227
+Supplied contacts alone did not reject this polynomial.
