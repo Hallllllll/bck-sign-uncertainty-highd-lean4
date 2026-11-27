@@ -28,6 +28,10 @@ With \(t=2\pi\|x\|^2\), write the witness as \(f(x)=P(t)e^{-t/2}\). Each pair be
 
 The degree-128 planar witness uses an exchange linear program and a rational adjustment of its constant coefficient. Degrees 64, 128, 256 and 512 were also reached by an explicit square perturbation. All four perturbations passed exact verification. The 256-degree split-tail Lean benchmark reached its 900-second budget. Dimensions three and four use Hermite interpolation at contact coordinates followed by exact sign verification. All three named bounds use one rational polynomial identity on the entire ray. [Proof and computational evidence](PROOF.md) · [Research log](RESEARCH_LOG.md)
 
+### Archived release
+
+Version 1.0.0 is archived on Zenodo. [Version DOI 10.5281/zenodo.24590366](https://doi.org/10.5281/zenodo.24590366)
+
 ### Reproducing the results
 
 The Lean project pins Lean 4.36.0 and mathlib commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. From the repository root on Linux with elan, GNU time, util-linux and tmux installed, obtain the mathlib objects, then run the full check. The script requires a fresh output directory, preserves any existing project build, and records the sources, toolchain, wall time, CPU times and maximum resident memory for each operation.
